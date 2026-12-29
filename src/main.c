@@ -629,7 +629,7 @@ static uint64_t gd_Fsfirst(gd_FsfirstArgs* sp) {
 			TrapReturn(EPTHNF);
 		}
 
-		if (sp->attr & AM_VOL) {
+		if (sp->attr == AM_VOL) {
 			char volpath[3];
 			volpath[0] = (char)('A' + dev);
 			volpath[1] = ':';
