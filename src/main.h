@@ -28,7 +28,7 @@
 
 #define MAX_DRIVES 		16
 #define MAX_FILES		31
-#define FILEHANDLE_BASE	(127-MAX_FILES)
+#define FILEHANDLE_BASE	(100-MAX_FILES)	/* below 100: Pure C uses 100-139 internally */
 
 typedef struct {
 	FATFS		fs;
